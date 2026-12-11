@@ -1,0 +1,480 @@
+{
+ "version": 1,
+ "name": "资产库通用目录模板",
+ "tree": [
+  {
+   "id": "home",
+   "title": "资产库首页",
+   "type": "doc",
+   "desc": "整个资产库的入口：各库放什么、怎么找、谁负责"
+  },
+  {
+   "id": "nav",
+   "title": "00 使用说明",
+   "parent": "home",
+   "type": "folder",
+   "desc": ""
+  },
+  {
+   "id": "nav.guide",
+   "title": "资产库使用说明",
+   "parent": "nav",
+   "type": "doc",
+   "desc": "命名规范、入库流程、权限说明"
+  },
+  {
+   "id": "nav.map",
+   "title": "目录地图",
+   "parent": "nav",
+   "type": "doc",
+   "desc": "各库分别放什么、什么时候用"
+  },
+  {
+   "id": "brand",
+   "title": "01 品牌库",
+   "parent": "home",
+   "type": "folder",
+   "dept": 1,
+   "desc": ""
+  },
+  {
+   "id": "brand.vi",
+   "title": "品牌规范",
+   "parent": "brand",
+   "type": "doc",
+   "dept": 1,
+   "desc": "Logo、色彩、字体、使用禁忌"
+  },
+  {
+   "id": "brand.photo",
+   "title": "照片",
+   "parent": "brand",
+   "type": "folder",
+   "dept": 1,
+   "accepts": [
+    "图片"
+   ],
+   "desc": "形象照、活动照、场景照"
+  },
+  {
+   "id": "brand.video",
+   "title": "视频素材",
+   "parent": "brand",
+   "type": "folder",
+   "dept": 5,
+   "accepts": [
+    "视频"
+   ],
+   "desc": "口播原片、空镜、成片"
+  },
+  {
+   "id": "brand.quote",
+   "title": "金句与观点",
+   "parent": "brand",
+   "type": "table",
+   "dept": 1,
+   "accepts": [
+    "文案"
+   ],
+   "desc": "可复用的金句、观点、故事"
+  },
+  {
+   "id": "brand.proof",
+   "title": "背书资料",
+   "parent": "brand",
+   "type": "folder",
+   "dept": 2,
+   "desc": "资质证书、媒体报道、合作方背书"
+  },
+  {
+   "id": "product",
+   "title": "02 产品库",
+   "parent": "home",
+   "type": "folder",
+   "dept": 3,
+   "desc": ""
+  },
+  {
+   "id": "product.list",
+   "title": "产品与价格表",
+   "parent": "product",
+   "type": "table",
+   "dept": 3,
+   "desc": "产品、价格、权益、适用人群"
+  },
+  {
+   "id": "product.faq",
+   "title": "产品百问百答",
+   "parent": "product",
+   "type": "doc",
+   "dept": 4,
+   "accepts": [
+    "文案"
+   ],
+   "desc": "客户最常问的问题和标准回答"
+  },
+  {
+   "id": "product.sop",
+   "title": "交付 SOP",
+   "parent": "product",
+   "type": "doc",
+   "dept": 3,
+   "desc": "每个产品从成交到交付的步骤"
+  },
+  {
+   "id": "product.batch",
+   "title": "课期 / 批次档案",
+   "parent": "product",
+   "type": "table",
+   "dept": 3,
+   "desc": "每一期的时间、地点、名额、报名情况"
+  },
+  {
+   "id": "mkt",
+   "title": "03 营销库",
+   "parent": "home",
+   "type": "folder",
+   "dept": 1,
+   "desc": ""
+  },
+  {
+   "id": "mkt.poster",
+   "title": "海报与物料",
+   "parent": "mkt",
+   "type": "folder",
+   "dept": 1,
+   "accepts": [
+    "图片"
+   ],
+   "desc": "活动海报、详情页、宣传物料"
+  },
+  {
+   "id": "mkt.moments",
+   "title": "朋友圈素材",
+   "parent": "mkt",
+   "type": "table",
+   "dept": 1,
+   "accepts": [
+    "文案",
+    "图片"
+   ],
+   "desc": "按日期排好的朋友圈文案和配图"
+  },
+  {
+   "id": "mkt.script",
+   "title": "短视频脚本",
+   "parent": "mkt",
+   "type": "table",
+   "dept": 5,
+   "accepts": [
+    "视频",
+    "文案"
+   ],
+   "desc": "选题、脚本、拍摄状态"
+  },
+  {
+   "id": "mkt.article",
+   "title": "图文与长文",
+   "parent": "mkt",
+   "type": "folder",
+   "dept": 1,
+   "accepts": [
+    "文案"
+   ],
+   "desc": "公众号、小红书图文"
+  },
+  {
+   "id": "mkt.campaign",
+   "title": "活动方案",
+   "parent": "mkt",
+   "type": "folder",
+   "dept": 3,
+   "accepts": [
+    "文案"
+   ],
+   "desc": "活动策划、执行清单、复盘"
+  },
+  {
+   "id": "sales",
+   "title": "04 销售库",
+   "parent": "home",
+   "type": "folder",
+   "dept": 4,
+   "desc": ""
+  },
+  {
+   "id": "sales.flow",
+   "title": "销售流程",
+   "parent": "sales",
+   "type": "doc",
+   "dept": 4,
+   "desc": "从线索到成交的标准步骤"
+  },
+  {
+   "id": "sales.talk",
+   "title": "话术",
+   "parent": "sales",
+   "type": "table",
+   "dept": 4,
+   "accepts": [
+    "文案"
+   ],
+   "desc": "开场、挖需、报价、异议处理、逼单"
+  },
+  {
+   "id": "sales.case",
+   "title": "客户案例",
+   "parent": "sales",
+   "type": "folder",
+   "dept": 4,
+   "accepts": [
+    "文案",
+    "图片"
+   ],
+   "desc": "可对外讲的成功案例"
+  },
+  {
+   "id": "sales.quote",
+   "title": "报价与合同模板",
+   "parent": "sales",
+   "type": "folder",
+   "dept": 2,
+   "accepts": [
+    "合同"
+   ],
+   "desc": "报价单、标准合同、补充协议"
+  },
+  {
+   "id": "sales.deal",
+   "title": "成交记录",
+   "parent": "sales",
+   "type": "table",
+   "dept": 4,
+   "accepts": [
+    "数据"
+   ],
+   "desc": "每一单的金额、产品、负责人"
+  },
+  {
+   "id": "crm",
+   "title": "05 客户库",
+   "parent": "home",
+   "type": "folder",
+   "dept": 4,
+   "desc": ""
+  },
+  {
+   "id": "crm.lead",
+   "title": "线索表",
+   "parent": "crm",
+   "type": "table",
+   "dept": 5,
+   "accepts": [
+    "线索"
+   ],
+   "desc": "来源、意向、负责人、跟进状态"
+  },
+  {
+   "id": "crm.client",
+   "title": "客户档案",
+   "parent": "crm",
+   "type": "table",
+   "dept": 4,
+   "accepts": [
+    "线索",
+    "数据"
+   ],
+   "desc": "客户信息、需求、历史沟通"
+  },
+  {
+   "id": "crm.student",
+   "title": "学员档案",
+   "parent": "crm",
+   "type": "table",
+   "dept": 3,
+   "accepts": [
+    "数据"
+   ],
+   "desc": "学员、课期、缴费、核销"
+  },
+  {
+   "id": "crm.group",
+   "title": "社群运营记录",
+   "parent": "crm",
+   "type": "table",
+   "dept": 3,
+   "accepts": [
+    "数据"
+   ],
+   "desc": "群、活跃度、活动、转化"
+  },
+  {
+   "id": "ops",
+   "title": "06 运营数据库",
+   "parent": "home",
+   "type": "folder",
+   "dept": 3,
+   "desc": ""
+  },
+  {
+   "id": "ops.publish",
+   "title": "内容发布记录",
+   "parent": "ops",
+   "type": "table",
+   "dept": 5,
+   "accepts": [
+    "视频",
+    "文案"
+   ],
+   "desc": "发了什么、在哪发、数据怎样"
+  },
+  {
+   "id": "ops.traffic",
+   "title": "流量数据日报",
+   "parent": "ops",
+   "type": "table",
+   "dept": 5,
+   "accepts": [
+    "数据"
+   ],
+   "desc": "各账号每日粉丝、播放、引流"
+  },
+  {
+   "id": "ops.review",
+   "title": "复盘与周报",
+   "parent": "ops",
+   "type": "folder",
+   "dept": 3,
+   "accepts": [
+    "数据",
+    "文案"
+   ],
+   "desc": "周报、月报、活动复盘"
+  },
+  {
+   "id": "ops.calendar",
+   "title": "内容与活动日历",
+   "parent": "ops",
+   "type": "sheet",
+   "dept": 3,
+   "accepts": [
+    "文案"
+   ],
+   "desc": "每周排期"
+  },
+  {
+   "id": "fin",
+   "title": "07 财务库",
+   "parent": "home",
+   "type": "folder",
+   "dept": 0,
+   "desc": ""
+  },
+  {
+   "id": "fin.ledger",
+   "title": "收支台账",
+   "parent": "fin",
+   "type": "table",
+   "dept": 0,
+   "accepts": [
+    "数据"
+   ],
+   "desc": "每笔收入支出"
+  },
+  {
+   "id": "fin.receivable",
+   "title": "回款与应收",
+   "parent": "fin",
+   "type": "table",
+   "dept": 0,
+   "accepts": [
+    "数据"
+   ],
+   "desc": "定金、尾款、对公回款、逾期"
+  },
+  {
+   "id": "fin.forecast",
+   "title": "现金流预测",
+   "parent": "fin",
+   "type": "sheet",
+   "dept": 0,
+   "accepts": [
+    "数据"
+   ],
+   "desc": "未来 4–12 周的现金流"
+  },
+  {
+   "id": "legal",
+   "title": "08 法务库",
+   "parent": "home",
+   "type": "folder",
+   "dept": 2,
+   "desc": ""
+  },
+  {
+   "id": "fin.contract",
+   "title": "合同台账",
+   "parent": "legal",
+   "type": "table",
+   "dept": 2,
+   "accepts": [
+    "合同"
+   ],
+   "desc": "合同、金额、到期、审核状态"
+  },
+  {
+   "id": "fin.compliance",
+   "title": "合规审核记录",
+   "parent": "legal",
+   "type": "table",
+   "dept": 2,
+   "accepts": [
+    "合同",
+    "文案"
+   ],
+   "desc": "宣传语、合同条款的审核意见"
+  },
+  {
+   "id": "org",
+   "title": "09 组织库",
+   "parent": "home",
+   "type": "folder",
+   "desc": ""
+  },
+  {
+   "id": "org.chart",
+   "title": "组织架构与岗位",
+   "parent": "org",
+   "type": "doc",
+   "desc": "部门、岗位、职责"
+  },
+  {
+   "id": "org.ai",
+   "title": "AI 员工说明书",
+   "parent": "org",
+   "type": "folder",
+   "desc": "每个 AI 员工能做什么、怎么用"
+  },
+  {
+   "id": "org.train",
+   "title": "培训资料",
+   "parent": "org",
+   "type": "folder",
+   "desc": "新人上手、技能培训"
+  },
+  {
+   "id": "org.rule",
+   "title": "制度与流程",
+   "parent": "org",
+   "type": "folder",
+   "desc": "审批、报销、权限"
+  },
+  {
+   "id": "archive",
+   "title": "99 归档库",
+   "parent": "home",
+   "type": "folder",
+   "desc": "过期或不再使用的资料，只读"
+  }
+ ]
+}
